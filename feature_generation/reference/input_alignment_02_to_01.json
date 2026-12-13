@@ -1,0 +1,68 @@
+{
+  "alignment": {
+    "rV": {
+      "factor": 0.7913752913752914,
+      "mode": "location_scale",
+      "basis": "IQR",
+      "source_median": 0.000500023365020752,
+      "target_median": 0.0009226799011230469
+    },
+    "rP": {
+      "factor": 0.1663042987956155,
+      "mode": "location_scale",
+      "basis": "IQR",
+      "source_median": 1072.1875,
+      "target_median": 4528.0
+    },
+    "rQ": {
+      "factor": 0.23428545374300466,
+      "mode": "location_scale",
+      "basis": "IQR",
+      "source_median": 486.375,
+      "target_median": 888.046875
+    }
+  },
+  "statistics": {
+    "01": {
+      "rV": {
+        "median": 0.000500023365020752,
+        "IQR": 0.0001214146614074707,
+        "q99_minus_median": 0.0004482865333557129,
+        "rows": 34203
+      },
+      "rP": {
+        "median": 1072.1875,
+        "IQR": 1152.125,
+        "q99_minus_median": 2363.002187500007,
+        "rows": 34203
+      },
+      "rQ": {
+        "median": 486.375,
+        "IQR": 383.875,
+        "q99_minus_median": 452.5,
+        "rows": 34203
+      }
+    },
+    "02": {
+      "rV": {
+        "median": 0.0009226799011230469,
+        "IQR": 0.00015342235565185547,
+        "q99_minus_median": 0.0012508332729339582,
+        "rows": 34206
+      },
+      "rP": {
+        "median": 4528.0,
+        "IQR": 6927.8125,
+        "q99_minus_median": 31580.125,
+        "rows": 34206
+      },
+      "rQ": {
+        "median": 888.046875,
+        "IQR": 1638.49267578125,
+        "q99_minus_median": 9330.311328124984,
+        "rows": 34206
+      }
+    }
+  },
+  "formula": "max(0,(equipment residual-target normal median)*sourceIQR/targetIQR+source normal median)"
+}

@@ -1,0 +1,295 @@
+{
+  "format_version": 1,
+  "models": {
+    "M1-F8": {
+      "grids": [
+        "01"
+      ],
+      "input": "direct",
+      "features": [
+        "zV",
+        "zP",
+        "zQ",
+        "zmax",
+        "hot_share30",
+        "frozen_bus_pair_ratio",
+        "new_dead_no_state_change_ratio",
+        "hot_bus_count"
+      ],
+      "threshold": 0.38251635432243347,
+      "training_rows": 58303,
+      "attack_rows": 3072,
+      "attack_events": 10,
+      "xgboost": {
+        "n_estimators": 100,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "tree_method": "hist",
+        "eval_metric": "logloss",
+        "random_state": 42,
+        "n_jobs": 4
+      },
+      "file": "models/M1-F8.pkl"
+    },
+    "M1-F11": {
+      "grids": [
+        "01"
+      ],
+      "input": "direct",
+      "features": [
+        "zV",
+        "zP",
+        "zQ",
+        "zmax",
+        "hot_share30",
+        "frozen_bus_pair_ratio",
+        "new_dead_no_state_change_ratio",
+        "hot_bus_count",
+        "local_voltage_ramp_max120",
+        "local_power_ramp_max120",
+        "local_current_ramp_max120"
+      ],
+      "threshold": 0.21115702688693647,
+      "training_rows": 58303,
+      "attack_rows": 3072,
+      "attack_events": 10,
+      "xgboost": {
+        "n_estimators": 100,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "tree_method": "hist",
+        "eval_metric": "logloss",
+        "random_state": 42,
+        "n_jobs": 4
+      },
+      "file": "models/M1-F11.pkl"
+    },
+    "M1-A+C": {
+      "grids": [
+        "01"
+      ],
+      "input": "A",
+      "features": [
+        "zV",
+        "zP",
+        "zQ",
+        "zmax",
+        "hot_share30",
+        "frozen_bus_pair_ratio",
+        "new_dead_no_state_change_ratio",
+        "hot_bus_count",
+        "unpaired_open_count60"
+      ],
+      "threshold": 0.19845353066921234,
+      "training_rows": 58303,
+      "attack_rows": 3072,
+      "attack_events": 10,
+      "xgboost": {
+        "n_estimators": 100,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "tree_method": "hist",
+        "eval_metric": "logloss",
+        "random_state": 42,
+        "n_jobs": 4
+      },
+      "file": "models/M1-A+C.pkl"
+    },
+    "M5-F11": {
+      "grids": [
+        "01",
+        "02"
+      ],
+      "input": "direct",
+      "features": [
+        "zV",
+        "zP",
+        "zQ",
+        "zmax",
+        "hot_share30",
+        "frozen_bus_pair_ratio",
+        "new_dead_no_state_change_ratio",
+        "hot_bus_count",
+        "local_voltage_ramp_max120",
+        "local_power_ramp_max120",
+        "local_current_ramp_max120"
+      ],
+      "threshold": 0.5228574413061046,
+      "training_rows": 114904,
+      "attack_rows": 8495,
+      "attack_events": 27,
+      "xgboost": {
+        "n_estimators": 100,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "tree_method": "hist",
+        "eval_metric": "logloss",
+        "random_state": 42,
+        "n_jobs": 4
+      },
+      "file": "models/M5-F11.pkl"
+    },
+    "M5-A+C": {
+      "grids": [
+        "01",
+        "02"
+      ],
+      "input": "A",
+      "features": [
+        "zV",
+        "zP",
+        "zQ",
+        "zmax",
+        "hot_share30",
+        "frozen_bus_pair_ratio",
+        "new_dead_no_state_change_ratio",
+        "hot_bus_count",
+        "unpaired_open_count60"
+      ],
+      "threshold": 0.3051038956642149,
+      "training_rows": 114904,
+      "attack_rows": 8495,
+      "attack_events": 27,
+      "xgboost": {
+        "n_estimators": 100,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "tree_method": "hist",
+        "eval_metric": "logloss",
+        "random_state": 42,
+        "n_jobs": 4
+      },
+      "file": "models/M5-A+C.pkl"
+    },
+    "M4-F11": {
+      "grids": [
+        "02"
+      ],
+      "input": "direct",
+      "features": [
+        "zV",
+        "zP",
+        "zQ",
+        "zmax",
+        "hot_share30",
+        "frozen_bus_pair_ratio",
+        "new_dead_no_state_change_ratio",
+        "hot_bus_count",
+        "local_voltage_ramp_max120",
+        "local_power_ramp_max120",
+        "local_current_ramp_max120"
+      ],
+      "threshold": 0.4781852483749393,
+      "training_rows": 56601,
+      "attack_rows": 5423,
+      "attack_events": 17,
+      "xgboost": {
+        "n_estimators": 100,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "tree_method": "hist",
+        "eval_metric": "logloss",
+        "random_state": 42,
+        "n_jobs": 4
+      },
+      "file": "models/M4-F11.pkl",
+      "threshold_source": "02_normal_val"
+    },
+    "M4-A+C": {
+      "grids": [
+        "02"
+      ],
+      "input": "A",
+      "features": [
+        "zV",
+        "zP",
+        "zQ",
+        "zmax",
+        "hot_share30",
+        "frozen_bus_pair_ratio",
+        "new_dead_no_state_change_ratio",
+        "hot_bus_count",
+        "unpaired_open_count60"
+      ],
+      "threshold": 0.5092810392379761,
+      "training_rows": 56601,
+      "attack_rows": 5423,
+      "attack_events": 17,
+      "xgboost": {
+        "n_estimators": 100,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "tree_method": "hist",
+        "eval_metric": "logloss",
+        "random_state": 42,
+        "n_jobs": 4
+      },
+      "file": "models/M4-A+C.pkl",
+      "threshold_source": "02_normal_val"
+    }
+  },
+  "conditions": {
+    "M1-F8": {
+      "model": "M1-F8",
+      "variant": "F8",
+      "aligned": false
+    },
+    "M1-F11": {
+      "model": "M1-F11",
+      "variant": "F11",
+      "aligned": false
+    },
+    "M1-A+C": {
+      "model": "M1-A+C",
+      "variant": "AC",
+      "aligned": false
+    },
+    "M5-F11": {
+      "model": "M5-F11",
+      "variant": "F11",
+      "aligned": false
+    },
+    "M5-A+C": {
+      "model": "M5-A+C",
+      "variant": "AC",
+      "aligned": false
+    },
+    "M1-F11-aligned": {
+      "model": "M1-F11",
+      "variant": "F11",
+      "aligned": true
+    },
+    "M5-F11-aligned": {
+      "model": "M5-F11",
+      "variant": "F11",
+      "aligned": true
+    },
+    "M4-F11": {
+      "model": "M4-F11",
+      "variant": "F11",
+      "aligned": false
+    },
+    "M4-A+C": {
+      "model": "M4-A+C",
+      "variant": "AC",
+      "aligned": false
+    }
+  },
+  "history_seconds": 180,
+  "alarm_consecutive_samples": 3,
+  "alarm_comparison": "strict > threshold",
+  "normal_reference_by_grid": {
+    "01": "../feature_generation/reference/normal_A_01.json",
+    "02": "../feature_generation/reference/normal_A_02.json",
+    "03": "../feature_generation/reference/normal_A_02.json"
+  },
+  "alignment_by_grid": {
+    "01": null,
+    "02": "../feature_generation/reference/input_alignment_02_to_01.json",
+    "03": "../feature_generation/reference/input_alignment_02_to_01.json"
+  },
+  "policy_03": "Use frozen02 statistics. First180 seconds are history only. No03 normal fitting.",
+  "state_monitor": false,
+  "online_adaptation": false,
+  "threshold_policy": "Frozen final cutoffs. No refit or threshold search in this package."
+}
