@@ -1,4 +1,4 @@
-# Cross-Grid Generalization and Reuse of Cyberattack Detection Models
+# Cross-Grid Intrusion Detection: Feature Generalization & Model Reuse
 
 This project uses the Sherlock dataset to compare cross-grid model reuse, normal-data-based input calibration, and joint training of XGBoost detectors built on common features.
 
