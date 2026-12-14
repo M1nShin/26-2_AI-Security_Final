@@ -1,0 +1,40 @@
+{
+  "grid_methods": {
+    "from_dict": "(self, dict_representation: dict)",
+    "from_external": "(self, external_model: Any)",
+    "from_primitive_dict": "(self, power_grid_dict: dict)",
+    "get_grid_value_by_identifier": "(self, grid_value_identifier: str) -> powerowl.layers.powergrid.values.grid_value.GridValue",
+    "get_grid_value_by_pandapower_path": "(self, table: str, index: int, column: str) -> Optional[powerowl.layers.powergrid.values.grid_value.GridValue]",
+    "get_grid_values": "(self) -> List[powerowl.layers.powergrid.values.grid_value.GridValue]",
+    "to_dict": "(self) -> dict",
+    "to_external": "(self) -> Any",
+    "to_primitive_dict": "(self, options: Optional[Dict] = None) -> dict"
+  },
+  "owl_methods": {
+    "export_scenario": "(self, target_folder: pathlib.Path, *, split_data_points: bool = True, export_mac_addresses: bool = True, create_extension_basics: bool = True)",
+    "get_model_node_of_power_grid_element": "(self, element: powerowl.layers.powergrid.elements.grid_element.GridElement) -> powerowl.graph.model_node.ModelNode",
+    "get_power_grid_dict": "(self, *, include_facilities: bool = True) -> dict"
+  },
+  "export_scenario_source": "    def export_scenario(self,\n                        target_folder: Path,\n                        *,\n                        split_data_points: bool = True,\n                        export_mac_addresses: bool = True,\n                        create_extension_basics: bool = True):\n        \"\"\"\n        Creates a scenario configuration from this PowerOwl instance.\n        The result is written to the given folder, which will be created if not existent.\n        \"\"\"\n        from powerowl.export.scenario_exporter import ScenarioExporter\n        exporter = ScenarioExporter(self,\n                                    clear_folder=True,\n                                    split_data_points=split_data_points,\n                                    fixed_mac_addresses=export_mac_addresses,\n                                    create_extension_basics=create_extension_basics)\n        return exporter.export(target_folder)\n",
+  "input_audit": {
+    "inventory": {
+      "bus": 99,
+      "external_grid": 1,
+      "line": 101,
+      "load": 96,
+      "sgen": 102,
+      "storage": 90,
+      "switch": 204,
+      "trafo": 2
+    },
+    "missing_ids": [],
+    "extra_ids": [],
+    "line_endpoint_mismatches": [],
+    "line_parameter_mismatches": [],
+    "bus_voltage_mismatches": [],
+    "switch_state_mismatches": [],
+    "reference_checks_pass": true
+  },
+  "error": "TypeError: conversion from NoneType to Decimal is not supported",
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/c/Users/User/Documents/2026/2/sherlock-lab/rural-stage3/probe_conversion.py\", line 28, in main\n    grid=PandaPowerGridModel();grid.from_external(net);out['imported']=True\n                               ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/c/Users/User/documents/2026/2/sherlock-lab/powerowl/powerowl/simulators/pandapower/pandapower_grid_model.py\", line 601, in from_external\n    PandaPowerGridModel._to_wattson_elem(net, 'ext_grid', ExternalGrid, builder)\n  File \"/mnt/c/Users/User/documents/2026/2/sherlock-lab/powerowl/powerowl/simulators/pandapower/pandapower_grid_model.py\", line 818, in _to_wattson_elem\n    grid_value.set_value(val, None, scale)\n  File \"/mnt/c/Users/User/documents/2026/2/sherlock-lab/powerowl/powerowl/layers/powergrid/values/grid_value.py\", line 358, in set_value\n    changed = self.raw_set_value(value, timestamp, value_scale, override_lock=override_lock)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/c/Users/User/documents/2026/2/sherlock-lab/powerowl/powerowl/layers/powergrid/values/grid_value.py\", line 303, in raw_set_value\n    value = self._scale.from_scale(value, value_scale)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/c/Users/User/documents/2026/2/sherlock-lab/powerowl/powerowl/layers/powergrid/values/units/scale.py\", line 69, in from_scale\n    base_value = value_scale.to_base(value)\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/mnt/c/Users/User/documents/2026/2/sherlock-lab/powerowl/powerowl/layers/powergrid/values/units/scale.py\", line 52, in to_base\n    d = Decimal(value)\n        ^^^^^^^^^^^^^^\nTypeError: conversion from NoneType to Decimal is not supported\n"
+}

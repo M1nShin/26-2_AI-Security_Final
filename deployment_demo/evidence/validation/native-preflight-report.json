@@ -1,0 +1,1024 @@
+{
+  "stage": "15.1B-native-screen",
+  "live_executed": false,
+  "pass": true,
+  "states": [
+    {
+      "elapsed_s": 0,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9992542723320879,
+      "voltage_max_pu": 1.0521146157582437,
+      "line_loading_max_pct": 86.53658976099082,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.2896243542249,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 0.0,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.001381065521703917,
+        "voltage_max_pu": -0.018198681314186782,
+        "line_loading_max_pct": -13.247167339671591,
+        "transformer_loading_max_pct": -24.84087202163593
+      },
+      "elapsed_compute_ms": 94.93286600081774
+    },
+    {
+      "elapsed_s": 15,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.999273734569073,
+      "voltage_max_pu": 1.0521255702859402,
+      "line_loading_max_pct": 86.53437633206218,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.30595184243805,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013799197513666428,
+        "voltage_max_pu": -0.018184955870850228,
+        "line_loading_max_pct": -13.279537168206332,
+        "transformer_loading_max_pct": -24.843486645526653
+      },
+      "elapsed_compute_ms": 92.37974600000598
+    },
+    {
+      "elapsed_s": 30,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9992931950788435,
+      "voltage_max_pu": 1.0521365234336695,
+      "line_loading_max_pct": 86.53216306652716,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.32228760206726,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013787741626976047,
+        "voltage_max_pu": -0.018171230562815666,
+        "line_loading_max_pct": -13.311909935834123,
+        "transformer_loading_max_pct": -24.84609596472336
+      },
+      "elapsed_compute_ms": 97.88113600006909
+    },
+    {
+      "elapsed_s": 45,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9993126538617444,
+      "voltage_max_pu": 1.0521474752016904,
+      "line_loading_max_pct": 86.52994996435342,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.338631621100724,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013776287556367395,
+        "voltage_max_pu": -0.01815750539002914,
+        "line_loading_max_pct": -13.344285637471927,
+        "transformer_loading_max_pct": -24.848699987679105
+      },
+      "elapsed_compute_ms": 64.9909439998737
+    },
+    {
+      "elapsed_s": 60,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9993321109180745,
+      "voltage_max_pu": 1.0521584255902556,
+      "line_loading_max_pct": 86.52773702549037,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.35498388757696,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.001376483530108552,
+        "voltage_max_pu": -0.018143780352328553,
+        "line_loading_max_pct": -13.376664267627504,
+        "transformer_loading_max_pct": -24.851298722732004
+      },
+      "elapsed_compute_ms": 69.41555799858179
+    },
+    {
+      "elapsed_s": 75,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.99930133579695,
+      "voltage_max_pu": 1.052152888667612,
+      "line_loading_max_pct": 86.54046759626172,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.3360019084151,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013879724105729796,
+        "voltage_max_pu": -0.018143342256976558,
+        "line_loading_max_pct": -13.336779358761035,
+        "transformer_loading_max_pct": -24.848331424042982
+      },
+      "elapsed_compute_ms": 56.598314999064314
+    },
+    {
+      "elapsed_s": 90,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9992685495656312,
+      "voltage_max_pu": 1.0521473499731084,
+      "line_loading_max_pct": 86.55319875166873,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.31703111417824,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0014014704633139585,
+        "voltage_max_pu": -0.01814290441905464,
+        "line_loading_max_pct": -13.296896488508878,
+        "transformer_loading_max_pct": -24.845356961975064
+      },
+      "elapsed_compute_ms": 80.24715499959711
+    },
+    {
+      "elapsed_s": 105,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.999235760186873,
+      "voltage_max_pu": 1.0521418095064123,
+      "line_loading_max_pct": 86.56593049168532,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.298071523595894,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0014149697252120452,
+        "voltage_max_pu": -0.018142466838677818,
+        "line_loading_max_pct": -13.257015660926598,
+        "transformer_loading_max_pct": -24.842375323393938
+      },
+      "elapsed_compute_ms": 92.27743500014185
+    },
+    {
+      "elapsed_s": 120,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9992029676600176,
+      "voltage_max_pu": 1.05213626726718,
+      "line_loading_max_pct": 86.57866281627426,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.27912315537242,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0014284701965843194,
+        "voltage_max_pu": -0.018142029515880287,
+        "line_loading_max_pct": -13.217136880010415,
+        "transformer_loading_max_pct": -24.839386495164632
+      },
+      "elapsed_compute_ms": 82.9154839993862
+    },
+    {
+      "elapsed_s": 135,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9990683481597363,
+      "voltage_max_pu": 1.0520862578695045,
+      "line_loading_max_pct": 86.57444172552349,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.21997511516788,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0015146776329485467,
+        "voltage_max_pu": -0.018094307227967343,
+        "line_loading_max_pct": -13.15811152495695,
+        "transformer_loading_max_pct": -24.8300926911379
+      },
+      "elapsed_compute_ms": 61.721799000224564
+    },
+    {
+      "elapsed_s": 150,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9989336856060952,
+      "voltage_max_pu": 1.0520362307275937,
+      "line_loading_max_pct": 86.57022183381225,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.160937794764216,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0016009114210971953,
+        "voltage_max_pu": -0.01804657818136124,
+        "line_loading_max_pct": -13.099098994569843,
+        "transformer_loading_max_pct": -24.820728353584776
+      },
+      "elapsed_compute_ms": 75.8798039987596
+    },
+    {
+      "elapsed_s": 165,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9987989799659619,
+      "voltage_max_pu": 1.051986185830979,
+      "line_loading_max_pct": 86.56600314198408,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.10201176323963,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0016871715854410718,
+        "voltage_max_pu": -0.017998842372993984,
+        "line_loading_max_pct": -13.040099340575395,
+        "transformer_loading_max_pct": -24.811293082672478
+      },
+      "elapsed_compute_ms": 103.01656400042702
+    },
+    {
+      "elapsed_s": 180,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9986642312062469,
+      "voltage_max_pu": 1.0519361231692164,
+      "line_loading_max_pct": 86.56178565092218,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.04319759222777,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0017734581503573432,
+        "voltage_max_pu": -0.01795109979984355,
+        "line_loading_max_pct": -12.981112615038711,
+        "transformer_loading_max_pct": -24.801786476767347
+      },
+      "elapsed_compute_ms": 104.070972000045
+    },
+    {
+      "elapsed_s": 195,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9985204605082205,
+      "voltage_max_pu": 1.0518929570750895,
+      "line_loading_max_pct": 86.57487967288561,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 40.97679859182256,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0018646393395416183,
+        "voltage_max_pu": -0.017865113615238792,
+        "line_loading_max_pct": -12.89350829486331,
+        "transformer_loading_max_pct": -24.791081203604932
+      },
+      "elapsed_compute_ms": 98.92948499873455
+    },
+    {
+      "elapsed_s": 210,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9983766381910967,
+      "voltage_max_pu": 1.0518497690236268,
+      "line_loading_max_pct": 86.58797676729152,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 40.91054352352663,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0019558506966520506,
+        "voltage_max_pu": -0.017779111733654318,
+        "line_loading_max_pct": -12.805920956962268,
+        "transformer_loading_max_pct": -24.780283407616352
+      },
+      "elapsed_compute_ms": 76.30660799986799
+    },
+    {
+      "elapsed_s": 225,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9982327642106138,
+      "voltage_max_pu": 1.0518065589996022,
+      "line_loading_max_pct": 86.60107693653356,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 40.84443322960368,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0020470922527641155,
+        "voltage_max_pu": -0.017693094144821897,
+        "line_loading_max_pct": -12.718350685861878,
+        "transformer_loading_max_pct": -24.76939249510083
+      },
+      "elapsed_compute_ms": 64.02713600073184
+    },
+    {
+      "elapsed_s": 240,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9980888385224508,
+      "voltage_max_pu": 1.0517633269877624,
+      "line_loading_max_pct": 86.61418018303277,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 40.77846855640708,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.002138364039023455,
+        "voltage_max_pu": -0.017607060838451094,
+        "line_loading_max_pct": -12.63079756614907,
+        "transformer_loading_max_pct": -24.758407869340928
+      },
+      "elapsed_compute_ms": 55.64925100043183
+    },
+    {
+      "elapsed_s": 255,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.998176420139528,
+      "voltage_max_pu": 1.051795115967903,
+      "line_loading_max_pct": 86.61060447272429,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 40.82110230766899,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.002087878107761343,
+        "voltage_max_pu": -0.01764743016341952,
+        "line_loading_max_pct": -12.672753975733329,
+        "transformer_loading_max_pct": -24.765646012318946
+      },
+      "elapsed_compute_ms": 54.255700000794604
+    },
+    {
+      "elapsed_s": 270,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9982639822512429,
+      "voltage_max_pu": 1.05182689584183,
+      "line_loading_max_pct": 86.60702973196479,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 40.86379735850406,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.002037402663036092,
+        "voltage_max_pu": -0.017687795411625906,
+        "line_loading_max_pct": -12.714715334351226,
+        "transformer_loading_max_pct": -24.772845060960535
+      },
+      "elapsed_compute_ms": 60.27817599897389
+    },
+    {
+      "elapsed_s": 285,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9983515248676812,
+      "voltage_max_pu": 1.0518586666133656,
+      "line_loading_max_pct": 86.60345596025866,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 40.906553481343316,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.001986937698131075,
+        "voltage_max_pu": -0.017728156584487564,
+        "line_loading_max_pct": -12.756681630176075,
+        "transformer_loading_max_pct": -24.78000517508675
+      },
+      "elapsed_compute_ms": 57.607577999078785
+    },
+    {
+      "elapsed_s": 300,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9984390479989188,
+      "voltage_max_pu": 1.0518904282863717,
+      "line_loading_max_pct": 86.59988315711095,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 40.94937044934191,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 2.7755575615628914e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0019364832064111548,
+        "voltage_max_pu": -0.017768513683462217,
+        "line_loading_max_pct": -12.798652851470678,
+        "transformer_loading_max_pct": -24.78712651397889
+      },
+      "elapsed_compute_ms": 56.292183999175904
+    },
+    {
+      "elapsed_s": 315,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9985220248939991,
+      "voltage_max_pu": 1.0519167700391305,
+      "line_loading_max_pct": 86.59270452763208,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 40.98783945812383,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.001895073752080978,
+        "voltage_max_pu": -0.01777236470736976,
+        "line_loading_max_pct": -12.843432026472286,
+        "transformer_loading_max_pct": -24.79362257454973
+      },
+      "elapsed_compute_ms": 58.92547800067405
+    },
+    {
+      "elapsed_s": 330,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9986049850368978,
+      "voltage_max_pu": 1.051943104337503,
+      "line_loading_max_pct": 86.58552692402817,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.02635751104889,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0018536728908206124,
+        "voltage_max_pu": -0.017776216419177482,
+        "line_loading_max_pct": -12.888215285654226,
+        "transformer_loading_max_pct": -24.800087538564263
+      },
+      "elapsed_compute_ms": 66.19028800014348
+    },
+    {
+      "elapsed_s": 345,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9986879284356079,
+      "voltage_max_pu": 1.0519694311843497,
+      "line_loading_max_pct": 86.57835034583445,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.06492444443573,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0018122806174613038,
+        "voltage_max_pu": -0.01778006881822658,
+        "line_loading_max_pct": -12.933002618024133,
+        "transformer_loading_max_pct": -24.806521520380556
+      },
+      "elapsed_compute_ms": 62.45137999940198
+    },
+    {
+      "elapsed_s": 360,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9987708550980222,
+      "voltage_max_pu": 1.0519957505824353,
+      "line_loading_max_pct": 86.57117479259382,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.103540095055195,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0017708969269233377,
+        "voltage_max_pu": -0.017783921903992805,
+        "line_loading_max_pct": -12.977794012464585,
+        "transformer_loading_max_pct": -24.812924634015985
+      },
+      "elapsed_compute_ms": 58.15619500026514
+    },
+    {
+      "elapsed_s": 375,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9988471755930607,
+      "voltage_max_pu": 1.0520168015328297,
+      "line_loading_max_pct": 86.57814063634919,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.12406571239112,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.001698387488332176,
+        "voltage_max_pu": -0.017843368013441108,
+        "line_loading_max_pct": -12.967231360387572,
+        "transformer_loading_max_pct": -24.816126336732644
+      },
+      "elapsed_compute_ms": 51.2229779997142
+    },
+    {
+      "elapsed_s": 390,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9989234830072513,
+      "voltage_max_pu": 1.0520378494679439,
+      "line_loading_max_pct": 86.58510660122928,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.14460371966616,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0016258886738962364,
+        "voltage_max_pu": -0.01790280591064719,
+        "line_loading_max_pct": -12.956668788229535,
+        "transformer_loading_max_pct": -24.819319365723935
+      },
+      "elapsed_compute_ms": 69.22739199944772
+    },
+    {
+      "elapsed_s": 405,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9989997773466913,
+      "voltage_max_pu": 1.0520588943888136,
+      "line_loading_max_pct": 86.5920726871371,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.16515409129402,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0015534004782961075,
+        "voltage_max_pu": -0.017962235598952603,
+        "line_loading_max_pct": -12.946106296095806,
+        "transformer_loading_max_pct": -24.82250373919664
+      },
+      "elapsed_compute_ms": 67.96167999891622
+    },
+    {
+      "elapsed_s": 420,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9990760586176118,
+      "voltage_max_pu": 1.0520799362965396,
+      "line_loading_max_pct": 86.59903889400677,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.185716801747375,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0014809228959781207,
+        "voltage_max_pu": -0.018021657081608522,
+        "line_loading_max_pct": -12.93554388379286,
+        "transformer_loading_max_pct": -24.825679475316363
+      },
+      "elapsed_compute_ms": 65.72540500019386
+    },
+    {
+      "elapsed_s": 435,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9991920998330623,
+      "voltage_max_pu": 1.0521172248499957,
+      "line_loading_max_pct": 86.59298503701463,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.239095241097125,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0014033891407598809,
+        "voltage_max_pu": -0.01809941889400135,
+        "line_loading_max_pct": -13.013449458193207,
+        "transformer_loading_max_pct": -24.8339403663524
+      },
+      "elapsed_compute_ms": 53.84443199909583
+    },
+    {
+      "elapsed_s": 450,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9992525000091311,
+      "voltage_max_pu": 1.0521544991214273,
+      "line_loading_max_pct": 86.58693280557164,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.29256313323893,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013814829377455373,
+        "voltage_max_pu": -0.018177167309741282,
+        "line_loading_max_pct": -13.091371836948781,
+        "transformer_loading_max_pct": -24.84214364128826
+      },
+      "elapsed_compute_ms": 55.14510000102746
+    },
+    {
+      "elapsed_s": 465,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.99929489400151,
+      "voltage_max_pu": 1.0521917591190244,
+      "line_loading_max_pct": 86.58088219859796,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.34612005814945,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013775694380177006,
+        "voltage_max_pu": -0.018254902336641177,
+        "line_loading_max_pct": -13.169310946181241,
+        "transformer_loading_max_pct": -24.850289596507622
+      },
+      "elapsed_compute_ms": 65.36982099896704
+    },
+    {
+      "elapsed_s": 480,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9993372727006643,
+      "voltage_max_pu": 1.0522290048508358,
+      "line_loading_max_pct": 86.5748332149878,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.399765597474385,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.001373657757794855,
+        "voltage_max_pu": -0.018332623982573848,
+        "line_loading_max_pct": -13.247266712243729,
+        "transformer_loading_max_pct": -24.85837852715619
+      },
+      "elapsed_compute_ms": 65.91665700034355
+    },
+    {
+      "elapsed_s": 495,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9993158903126463,
+      "voltage_max_pu": 1.052212637537866,
+      "line_loading_max_pct": 86.57439454567258,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.37949590222232,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.001375157392519477,
+        "voltage_max_pu": -0.01832887445561937,
+        "line_loading_max_pct": -13.2137938337507,
+        "transformer_loading_max_pct": -24.855303878742717
+      },
+      "elapsed_compute_ms": 61.311387000387185
+    },
+    {
+      "elapsed_s": 510,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9992945053078969,
+      "voltage_max_pu": 1.0521962679123122,
+      "line_loading_max_pct": 86.57395605958278,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.35923871618894,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013766573506034385,
+        "voltage_max_pu": -0.018325125078619164,
+        "line_loading_max_pct": -13.180323372745463,
+        "transformer_loading_max_pct": -24.852221085640252
+      },
+      "elapsed_compute_ms": 79.76674999918032
+    },
+    {
+      "elapsed_s": 525,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9992731176856926,
+      "voltage_max_pu": 1.0521798959735338,
+      "line_loading_max_pct": 86.57351775678993,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.33899406229539,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013781576322184907,
+        "voltage_max_pu": -0.018321375851686916,
+        "line_loading_max_pct": -13.146855336935758,
+        "transformer_loading_max_pct": -24.8491301316511
+      },
+      "elapsed_compute_ms": 53.91423900073278
+    },
+    {
+      "elapsed_s": 540,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9992517274453182,
+      "voltage_max_pu": 1.0521635217208745,
+      "line_loading_max_pct": 86.57307963734208,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.3187619634614,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013796582374626665,
+        "voltage_max_pu": -0.018317626774940754,
+        "line_loading_max_pct": -13.11338973396262,
+        "transformer_loading_max_pct": -24.846031000513733
+      },
+      "elapsed_compute_ms": 57.48938500073564
+    },
+    {
+      "elapsed_s": 555,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9992612056603979,
+      "voltage_max_pu": 1.0521758944885382,
+      "line_loading_max_pct": 86.57956794025506,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.32821046080952,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013790130524889976,
+        "voltage_max_pu": -0.018323956700443844,
+        "line_loading_max_pct": -13.111588510482008,
+        "transformer_loading_max_pct": -24.847540923947797
+      },
+      "elapsed_compute_ms": 71.28106500022113
+    },
+    {
+      "elapsed_s": 570,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9992706833908919,
+      "voltage_max_pu": 1.0521882667136324,
+      "line_loading_max_pct": 86.58605624819982,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.33766174756973,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013783679125517478,
+        "voltage_max_pu": -0.01833028640936929,
+        "line_loading_max_pct": -13.109787383613835,
+        "transformer_loading_max_pct": -24.849049088002296
+      },
+      "elapsed_compute_ms": 76.636593999865
+    },
+    {
+      "elapsed_s": 585,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9992801606368067,
+      "voltage_max_pu": 1.0522006383961577,
+      "line_loading_max_pct": 86.59254456116588,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.347115821451766,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013777228176572454,
+        "voltage_max_pu": -0.018336615901826114,
+        "line_loading_max_pct": -13.107986353399198,
+        "transformer_loading_max_pct": -24.85055549428327
+      },
+      "elapsed_compute_ms": 68.06488899928809
+    },
+    {
+      "elapsed_s": 600,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9992896373982254,
+      "voltage_max_pu": 1.0522130095362157,
+      "line_loading_max_pct": 86.59903287912702,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.35657268024071,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013770777677517554,
+        "voltage_max_pu": -0.018342945177743486,
+        "line_loading_max_pct": -13.106185419766447,
+        "transformer_loading_max_pct": -24.85206014431197
+      },
+      "elapsed_compute_ms": 54.45011700066971
+    },
+    {
+      "elapsed_s": 615,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9993164023739435,
+      "voltage_max_pu": 1.0522184272903043,
+      "line_loading_max_pct": 86.59024377236713,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.37087817525469,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013759013705213485,
+        "voltage_max_pu": -0.01831271969189774,
+        "line_loading_max_pct": -13.17462809810425,
+        "transformer_loading_max_pct": -24.85419405800141
+      },
+      "elapsed_compute_ms": 88.07866700044542
+    },
+    {
+      "elapsed_s": 630,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9993431643068009,
+      "voltage_max_pu": 1.0522238428753996,
+      "line_loading_max_pct": 86.58145507541028,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.385188917642616,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013747253586382513,
+        "voltage_max_pu": -0.018282493251959853,
+        "line_loading_max_pct": -13.243082355481846,
+        "transformer_loading_max_pct": -24.856323700906806
+      },
+      "elapsed_compute_ms": 90.4372160002822
+    },
+    {
+      "elapsed_s": 645,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9993699231978956,
+      "voltage_max_pu": 1.0522292562923643,
+      "line_loading_max_pct": 86.57266678818833,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.399504897677886,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013735497318492218,
+        "voltage_max_pu": -0.018252265857385375,
+        "line_loading_max_pct": -13.311548152380993,
+        "transformer_loading_max_pct": -24.858449080077747
+      },
+      "elapsed_compute_ms": 62.71279500106175
+    },
+    {
+      "elapsed_s": 660,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9993966790482497,
+      "voltage_max_pu": 1.0522346675419543,
+      "line_loading_max_pct": 86.56387891061004,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.41382610564547,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013723744899688528,
+        "voltage_max_pu": -0.018222037507630295,
+        "line_loading_max_pct": -13.380025449317756,
+        "transformer_loading_max_pct": -24.860570202564134
+      },
+      "elapsed_compute_ms": 75.78413199917122
+    },
+    {
+      "elapsed_s": 675,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9993982289183192,
+      "voltage_max_pu": 1.0522329615598862,
+      "line_loading_max_pct": 86.56950126535186,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.40610643587831,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.001373029608630283,
+        "voltage_max_pu": -0.01815207326360868,
+        "line_loading_max_pct": -13.372468791122586,
+        "transformer_loading_max_pct": -24.859628801479523
+      },
+      "elapsed_compute_ms": 71.57399099924078
+    },
+    {
+      "elapsed_s": 690,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.999399777842049,
+      "voltage_max_pu": 1.0522312546845767,
+      "line_loading_max_pct": 86.57512377260747,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.39838778272962,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013736848590589767,
+        "voltage_max_pu": -0.01808210146409195,
+        "line_loading_max_pct": -13.364912032539891,
+        "transformer_loading_max_pct": -24.858686148923745
+      },
+      "elapsed_compute_ms": 70.24367900157813
+    },
+    {
+      "elapsed_s": 705,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9994013258191586,
+      "voltage_max_pu": 1.05222954691573,
+      "line_loading_max_pct": 86.58074643237563,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.39067014779751,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 5.551115123125783e-17,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013743402413136652,
+        "voltage_max_pu": -0.01801212210633274,
+        "line_loading_max_pct": -13.357355173503592,
+        "transformer_loading_max_pct": -24.85774224364505
+      },
+      "elapsed_compute_ms": 60.66436899891414
+    },
+    {
+      "elapsed_s": 720,
+      "converged": true,
+      "pass": true,
+      "voltage_min_pu": 0.9994028728494573,
+      "voltage_max_pu": 1.0522278382531418,
+      "line_loading_max_pct": 86.58636924467952,
+      "line_loading_max_element": 10,
+      "transformer_loading_max_pct": 41.38295353269491,
+      "transformer_loading_max_element": 0,
+      "limits_pass": true,
+      "max_load_setpoint_error_mw_or_mvar": 1.1102230246251565e-16,
+      "offline_metric_delta": {
+        "voltage_min_pu": -0.0013749957554056724,
+        "voltage_max_pu": -0.01794213518769694,
+        "line_loading_max_pct": -13.349798214030656,
+        "transformer_loading_max_pct": -24.856797084349438
+      },
+      "elapsed_compute_ms": 69.99353600076574
+    }
+  ],
+  "baseline_integrity": {
+    "checked_files": 69,
+    "mismatches": [],
+    "unexpected_scenario_files": [],
+    "pass": true
+  },
+  "offline_report_sha256": "2bb340de51fededa752078f130db3bb1f42bb4959e6dc571d1661c09c6def8dc",
+  "versions": {
+    "pandapower": "3.5.6",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "PyYAML": "6.0.3"
+  },
+  "native_grid_sha256": "8383e24ca76a3f246093aeecb1552be1764dea4d39006f31e7db2d4aa1c9d0f1",
+  "startup_profile_flags_enabled": 288,
+  "native_baseline": {
+    "voltage_min_pu": 0.9992542723320879,
+    "voltage_max_pu": 1.0521146157582437,
+    "line_loading_max_pct": 86.53658976099082,
+    "line_loading_max_element": 10,
+    "transformer_loading_max_pct": 41.2896243542249,
+    "transformer_loading_max_element": 0,
+    "limits_pass": true,
+    "max_load_setpoint_error_mw_or_mvar": 0.0
+  },
+  "observed_file_sha256": "933da950dd7ee031d99a7286be4123874819cb47fdea8a3a012f0032be48137f",
+  "static_scada_comparison": {
+    "run_id": "876d38f4-1ea7-451d-af98-75f727dda20a",
+    "sequence": 814,
+    "sample_time": 1797074458.1439676,
+    "scope": "mapped bus voltage and load/sgen P/Q; historical static reference",
+    "matched": 300,
+    "missing": 0,
+    "mismatches": [],
+    "pass": true
+  },
+  "passed_states": 49
+}

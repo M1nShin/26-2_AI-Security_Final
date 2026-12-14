@@ -1,0 +1,214 @@
+{
+  "attempts": [
+    {
+      "mode": "nan",
+      "changes": [
+        {
+          "table": "ext_grid",
+          "column": "sn_mva",
+          "rows": 1,
+          "previous_dtype": "object",
+          "action": "nan"
+        },
+        {
+          "table": "ext_grid",
+          "column": "p_disp_mw",
+          "rows": 1,
+          "previous_dtype": "object",
+          "action": "nan"
+        },
+        {
+          "table": "ext_grid",
+          "column": "min_p_mw",
+          "rows": 1,
+          "previous_dtype": "object",
+          "action": "nan"
+        },
+        {
+          "table": "ext_grid",
+          "column": "max_p_mw",
+          "rows": 1,
+          "previous_dtype": "object",
+          "action": "nan"
+        },
+        {
+          "table": "ext_grid",
+          "column": "min_q_mvar",
+          "rows": 1,
+          "previous_dtype": "object",
+          "action": "nan"
+        },
+        {
+          "table": "ext_grid",
+          "column": "max_q_mvar",
+          "rows": 1,
+          "previous_dtype": "object",
+          "action": "nan"
+        },
+        {
+          "table": "load",
+          "column": "min_p_mw",
+          "rows": 96,
+          "previous_dtype": "object",
+          "action": "nan"
+        },
+        {
+          "table": "load",
+          "column": "max_p_mw",
+          "rows": 96,
+          "previous_dtype": "object",
+          "action": "nan"
+        },
+        {
+          "table": "load",
+          "column": "min_q_mvar",
+          "rows": 96,
+          "previous_dtype": "object",
+          "action": "nan"
+        },
+        {
+          "table": "load",
+          "column": "max_q_mvar",
+          "rows": 96,
+          "previous_dtype": "object",
+          "action": "nan"
+        },
+        {
+          "table": "sgen",
+          "column": "min_p_mw",
+          "rows": 102,
+          "previous_dtype": "object",
+          "action": "nan"
+        },
+        {
+          "table": "sgen",
+          "column": "max_p_mw",
+          "rows": 102,
+          "previous_dtype": "object",
+          "action": "nan"
+        },
+        {
+          "table": "sgen",
+          "column": "slack_weight",
+          "rows": 102,
+          "previous_dtype": "object",
+          "action": "nan"
+        }
+      ],
+      "imported": true,
+      "roundtrip_audit": {
+        "inventory": {
+          "bus": 99,
+          "external_grid": 1,
+          "line": 101,
+          "load": 96,
+          "sgen": 102,
+          "storage": 90,
+          "switch": 204,
+          "trafo": 2
+        },
+        "missing_ids": [],
+        "extra_ids": [],
+        "line_endpoint_mismatches": [],
+        "line_parameter_mismatches": [],
+        "bus_voltage_mismatches": [],
+        "switch_state_mismatches": [],
+        "reference_checks_pass": true
+      },
+      "engineering_differences": [],
+      "converged": true,
+      "power_flow_comparison": {
+        "res_bus.vm_pu": {
+          "pass": true,
+          "max_abs_difference": 0.0
+        },
+        "res_bus.va_degree": {
+          "pass": true,
+          "max_abs_difference": 0.0
+        },
+        "res_bus.p_mw": {
+          "pass": true,
+          "max_abs_difference": 0.0
+        },
+        "res_bus.q_mvar": {
+          "pass": true,
+          "max_abs_difference": 0.0
+        },
+        "res_line.p_from_mw": {
+          "pass": true,
+          "max_abs_difference": 0.0
+        },
+        "res_line.q_from_mvar": {
+          "pass": true,
+          "max_abs_difference": 0.0
+        },
+        "res_line.p_to_mw": {
+          "pass": true,
+          "max_abs_difference": 0.0
+        },
+        "res_line.q_to_mvar": {
+          "pass": true,
+          "max_abs_difference": 0.0
+        },
+        "res_line.loading_percent": {
+          "pass": true,
+          "max_abs_difference": 0.0
+        },
+        "res_trafo.p_hv_mw": {
+          "pass": true,
+          "max_abs_difference": 0.0
+        },
+        "res_trafo.q_hv_mvar": {
+          "pass": true,
+          "max_abs_difference": 0.0
+        },
+        "res_trafo.p_lv_mw": {
+          "pass": true,
+          "max_abs_difference": 0.0
+        },
+        "res_trafo.q_lv_mvar": {
+          "pass": true,
+          "max_abs_difference": 0.0
+        },
+        "res_trafo.loading_percent": {
+          "pass": true,
+          "max_abs_difference": 0.0
+        },
+        "res_ext_grid.p_mw": {
+          "pass": true,
+          "max_abs_difference": 0.0
+        },
+        "res_ext_grid.q_mvar": {
+          "pass": true,
+          "max_abs_difference": 0.0
+        }
+      },
+      "validation_pass": true
+    }
+  ],
+  "imported": true,
+  "validation_pass": true,
+  "adapter_source": "    @staticmethod\n    def _to_wattson_elem(net, tbl: str, cls: Type[GridElement], builder: 'PowerGridModelBuilder'):\n        if tbl in net and len(net[tbl]) > 0:\n            if cls is None:\n                raise NotImplementedError(f\"No matching class for {tbl} elements\")\n            attribute_list = cls.get_specifications()\n            attributes = {}\n            for a in attribute_list:\n                attributes[a.name] = a\n\n            cm = PandaPowerGridModel.column_mapping()\n\n            for i, row_dict in net[tbl].to_dict(orient=\"index\").items():\n                element_pp_data = row_dict\n                config = {}\n                config.update(PandaPowerGridModel.handle_element_specials(element_pp_data, cls, builder))\n                if cls == Bus:\n                    # Check for geodata\n                    if \"bus_geodata\" in net:\n                        if i in net.bus_geodata.index:\n                            if \"coords\" in net.bus_geodata.columns:\n                                element_pp_data[\"coords\"] = net.bus_geodata.at[i, \"coords\"]\n                            if \"x\" in net.bus_geodata.columns and \"y\" in net.bus_geodata.columns:\n                                element_pp_data[\"geo\"] = (net.bus_geodata.at[i, \"x\"], net.bus_geodata.at[i, \"y\"])\n\n                cols = list(element_pp_data.keys())\n\n                for name, a in attributes.items():\n                    if name in config:\n                        continue\n                    if a.context not in [GridValueContext.GENERIC,\n                                         GridValueContext.PROPERTY,\n                                         GridValueContext.CONFIGURATION]:\n                        continue\n                    col = cm.get(name) if a.pp_column is None else a.pp_column\n\n                    if col is None and name not in PandaPowerGridModel._unassigned_mappings:\n                        PandaPowerGridModel.warn(\n                            f\"Unknown mapping for attribute {name} for {cls.__name__} ({tbl})\"\n                        )\n                        continue\n                    if col is False:\n                        # Column has no pandapower equivalent\n                        continue\n                    if col not in cols:\n                        if a.required:\n                            PandaPowerGridModel.warn(f\"Unknown column {col} for {cls.__name__} ({tbl})\")\n                        continue\n                    grid_value = GridValue.from_specification(a, None)\n\n                    unit, scale = PandaPowerGridModel.extract_unit_and_scale(col)\n                    if unit != Unit.NONE and grid_value.unit != unit:\n                        PandaPowerGridModel.warn(\n                            f\"Unit mismatch for {name} // {col} for {cls.__name__} ({grid_value.unit} vs {unit})\")\n                        continue\n\n                    val = element_pp_data[col]\n\n                    if isinstance(a.value_type, type) and issubclass(a.value_type, enum.Enum):\n                        val = PandaPowerGridModel.translate_value_to_enum(cls.prefix, col, val)\n                    if name.endswith(\"bus\"):\n                        # Get bus\n                        bus_id = element_pp_data[col]\n                        val = builder.get_element(\"bus\", bus_id)\n\n                    if name == \"geo_position\":\n                        # Try to handle geo data\n                        if isinstance(val, str):\n                            # Try JSON\n                            try:\n                                import json\n                                geo_data = json.loads(val)\n                                geo_type = geo_data.get(\"type\", \"Point\").lower()\n                                if geo_type == \"point\" and \"coordinates\" in geo_data:\n                                    val = geo_data[\"coordinates\"]\n                            except:\n                                PandaPowerGridModel.warn(f\"Could not handle geo_position for {name}: {val}\")\n                        else:\n                            PandaPowerGridModel.warn(f\"Could not handle geo_position for {name}: {val} (type {typeof(val)})\")\n\n                    grid_value.set_value(val, None, scale)\n                    config[name] = grid_value\n\n                config[\"index\"] = i\n                builder.create_elem(cls, **config)\n",
+  "primitive_source": "    def to_primitive_dict(self, options: Optional[Dict] = None) -> dict:\n        default_options = {}\n        if options is None:\n            options = {}\n        default_options.update(options)\n        options = default_options\n        d = self.to_dict()\n        elements = d[\"elements\"]\n        primitive_elements = {}\n        for e_type, elements_of_type in elements.items():\n            primitive_elements[e_type] = {}\n            for e_id, element in elements_of_type.items():\n                primitive_elements[e_type][e_id] = element.to_primitive_dict(options)\n        d[\"elements\"] = primitive_elements\n        return d\n",
+  "grid_export_source": "    def get_power_grid_dict(self, *, include_facilities: bool = True) -> dict:\n        if not include_facilities:\n            return self.power_grid.to_primitive_dict()\n        # Add Facilities\n        for e_type, elements in self.power_grid.elements.items():\n            for e_id, element_dict in elements.items():\n                element = self.power_grid.get_element(e_type, e_id)\n                node = self.get_model_node_of_power_grid_element(element)\n                facility = self.get_facility(node)\n                if facility is not None:\n                    element.set_data(\"facility_id\", facility.id)\n                    element.set_data(\"facility_name\", facility.name)\n        return self.power_grid.to_primitive_dict()\n",
+  "input_audit": {
+    "inventory": {
+      "bus": 99,
+      "external_grid": 1,
+      "line": 101,
+      "load": 96,
+      "sgen": 102,
+      "storage": 90,
+      "switch": 204,
+      "trafo": 2
+    },
+    "missing_ids": [],
+    "extra_ids": [],
+    "line_endpoint_mismatches": [],
+    "line_parameter_mismatches": [],
+    "bus_voltage_mismatches": [],
+    "switch_state_mismatches": [],
+    "reference_checks_pass": true
+  },
+  "selected_mode": "nan"
+}

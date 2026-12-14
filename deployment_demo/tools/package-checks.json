@@ -1,0 +1,10 @@
+{
+  "evidence_manifest_entries_verified": {
+    "evidence/live/D1/evidence-20261213-123049.tar.gz": 10,
+    "evidence/live/D2-A/evidence-20261213-142926.tar.gz": 10,
+    "evidence/live/V2/deployment-evidence.tar.gz": 21
+  },
+  "model_sha256": "f045ef1c501424e8c2fbf0b5839b9f05e32d8776eabbb3959755d11ca231b7fb",
+  "replay_rows": 2333,
+  "replay_alarm_starts": 2
+}

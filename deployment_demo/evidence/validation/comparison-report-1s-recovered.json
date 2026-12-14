@@ -1,0 +1,16 @@
+{
+  "method": "steady_state_bracketed_comparison_not_time_synchronized",
+  "physical_run_id": "94fa999a-28b3-411d-8207-2107128a8700",
+  "observed_run_id": "876d38f4-1ea7-451d-af98-75f727dda20a",
+  "physical_received_at": [
+    1797079578.242486,
+    1797079580.378325
+  ],
+  "observed_sample_time": 1797079579.1439903,
+  "counts": {
+    "match": 1530,
+    "missing_physical": 52
+  },
+  "mismatches": [],
+  "expected_points": 1582
+}
